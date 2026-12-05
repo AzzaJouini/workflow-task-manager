@@ -4,7 +4,7 @@ A web application for managing projects and tasks within a team. A **project man
 
 **Context:** Web Development / Software Engineering project, Semester 4 (2025–2026), Licence Business Computing (BI track), Esprit School of Business. Built with Scrum in 4 sprints.
 
-**My role:** in a team of 4, I developed the application (code, views, database), wrote the report and designed the UML diagrams.
+**My role:** I developed the application (code, views, database), wrote the report and designed the UML diagrams.
 
 **Stack:** Laravel 12 (PHP 8.2) · MySQL · Blade · Bootstrap 5 · MVC
 
