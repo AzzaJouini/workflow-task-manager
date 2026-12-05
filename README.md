@@ -67,7 +67,3 @@ resources/views        Blade templates (Bootstrap 5)
 routes/web.php         public, authenticated and manager-only routes
 docs/                  report, screenshots, UML diagrams
 ```
-
-## Team
-
-Azza Jouini, Hanna Hmouda, Salsabil Ben ElHadj, Firas Ben Salem.
